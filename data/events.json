@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:36:44.585278+00:00",
+  "updated_at": "2026-12-07T08:23:19.560800+00:00",
   "source": "CTFtime API",
   "events": [
     {
@@ -275,6 +275,24 @@
       "updated_at": "2026-12-03T07:34:51.599315+00:00"
     },
     {
+      "id": "3524",
+      "title": "SecurITy Challenge - VianuCTF 2026 Qualifiers",
+      "url": "https://vianuhack.club/",
+      "ctftime_url": "https://ctftime.org/event/3524/",
+      "start": "2026-12-12T10:00:00+00:00",
+      "finish": "2026-12-13T10:00:00+00:00",
+      "categories": [
+        "osint"
+      ],
+      "format": "Jeopardy",
+      "online": true,
+      "weight": 0,
+      "participants": 0,
+      "location": "",
+      "description": "SecurITy Challenge - VianuCTF 2026 is a cybersecurity competition for students, organized by the “Tudor Vianu” National College of Computer Science in Bucharest, Romania, together with the Vianu Cybersecurity Club.\r\n\r\nThe event promotes cybersecurity education by helping students develop the technical skills and knowledge needed to stay safe in the digital world, while also sparking interest in the field among young people.\r\n\r\nParticipants will tackle complex cybersecurity scenarios, think critically, and craft effective solutions to protect systems and data.\r\n\r\nCTF Format: Jeopardy\r\n\r\nThe contest includes challenges from all major categories - Web, Pwn, Crypto, Reverse Engineering, Misc, Forensics, OSINT, and more!\r\n\r\nDon’t forget to join our Discord server (https://discord.gg/Wnwt8zUhPx) for the latest updates about the competition!\r\n\r\nRegister here: https://app.cyber-edu.co/competition/security-challenge-2026\r\n\r\nParticipant categories:\r\nSeniors: open to participants aged 19 and over\r\nJuniors: open to participants under the age of 19\r\n\r\nSchedule (GMT+2):\r\n12th december 2026 12:00 CTF start\r\n13th december 2026 12:00 CTF ends\r\n\r\nThe duration of the competition is 24hrs (for the quals)\r\n\r\nTop 30 participants in each category qualify to the finals. \r\n\r\nFinals: 23rd of January 2027. \r\n\r\nPartners:\r\n- Orange\r\n- CyberEDU\r\n- UNBreakable România\r\n- Asociația StartEvo\r\n\r\nSponsors: TBA\r\n\r\nPrizes: TBA\r\n",
+      "updated_at": "2026-12-07T08:23:19.060142+00:00"
+    },
+    {
       "id": "3490",
       "title": "Cyber Ninja CTF 2026 - BLACKOUT",
       "url": "https://www.cyber-ninja-ctf.fr/",
@@ -290,7 +308,7 @@
       "participants": 0,
       "location": "",
       "description": "RÉSERVÉ UNIQUEMENT AUX LYCÉENS\r\n\r\n# Cyber Ninja CTF 2026 – BLACKOUT\r\n\r\nGardez Paris allumé !\r\n\r\nLe Cyber Ninja CTF revient pour sa 3e édition avec BLACKOUT, une compétition nationale de cybersécurité organisée par OTERIA Cyber School et destinée aux lycéens de toute la France.\r\n\r\nCette année, un mystérieux hacker surnommé « Lights-Out » menace les infrastructures critiques de Paris : métro, électricité, réseaux de communication et distribution d'eau.\r\n\r\nVotre mission : résoudre des challenges de cybersécurité, récupérer des flags, découvrir des indices cachés et arrêter Lights-Out avant que Paris ne soit plongé dans le noir.\r\n\r\n## Dates et déroulement\r\n\r\nQualifications en ligne\r\n- Début : samedi 19 décembre 2026 à 10h (heure de Paris)\r\n- Fin : dimanche 20 décembre 2026 à 10h (heure de Paris)\r\n- Durée : 24 heures\r\n- Format : Jeopardy\r\n- Participation : individuelle et gratuite\r\n\r\nFinale en présentiel\r\n- Date : samedi 16 janvier 2027\r\n- Lieu : campus OTERIA, région parisienne\r\n- Participants : les 80 meilleurs des qualifications éligibles\r\n- Invité spécial : V2F, youtubeur spécialisé en cybersécurité\r\n\r\n## Les challenges\r\n\r\nUne cinquantaine de flags répartis dans 9 catégories :\r\n\r\n- Web : exploitation de vulnérabilités Web\r\n- PWN : exploitation de programmes binaires\r\n- Reverse Engineering : rétro-ingénierie\r\n- Crypto : cryptographie\r\n- OSINT : recherche en sources ouvertes\r\n- DFIR : investigation numérique et réponse aux incidents\r\n- Hardware : sécurité matérielle\r\n- Programmi",
-      "updated_at": "2026-12-06T20:36:44.585185+00:00"
+      "updated_at": "2026-12-07T08:23:19.060210+00:00"
     },
     {
       "id": "3429",
@@ -308,7 +326,7 @@
       "participants": 22,
       "location": "",
       "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
-      "updated_at": "2026-12-06T20:36:44.585219+00:00"
+      "updated_at": "2026-12-07T08:23:19.060240+00:00"
     },
     {
       "id": "3511",
@@ -347,6 +365,7 @@
     "3510",
     "3511",
     "3512",
-    "3519"
+    "3519",
+    "3524"
   ]
 }
