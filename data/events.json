@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:38:48.300055+00:00",
+  "updated_at": "2026-12-16T21:08:39.879939+00:00",
   "source": "CTFtime API",
   "events": [
     {
@@ -308,7 +308,7 @@
       "participants": 0,
       "location": "",
       "description": "RÉSERVÉ UNIQUEMENT AUX LYCÉENS\r\n\r\n# Cyber Ninja CTF 2026 – BLACKOUT\r\n\r\nGardez Paris allumé !\r\n\r\nLe Cyber Ninja CTF revient pour sa 3e édition avec BLACKOUT, une compétition nationale de cybersécurité organisée par OTERIA Cyber School et destinée aux lycéens de toute la France.\r\n\r\nCette année, un mystérieux hacker surnommé « Lights-Out » menace les infrastructures critiques de Paris : métro, électricité, réseaux de communication et distribution d'eau.\r\n\r\nVotre mission : résoudre des challenges de cybersécurité, récupérer des flags, découvrir des indices cachés et arrêter Lights-Out avant que Paris ne soit plongé dans le noir.\r\n\r\n## Dates et déroulement\r\n\r\nQualifications en ligne\r\n- Début : samedi 19 décembre 2026 à 10h (heure de Paris)\r\n- Fin : dimanche 20 décembre 2026 à 10h (heure de Paris)\r\n- Durée : 24 heures\r\n- Format : Jeopardy\r\n- Participation : individuelle et gratuite\r\n\r\nFinale en présentiel\r\n- Date : samedi 16 janvier 2027\r\n- Lieu : campus OTERIA, région parisienne\r\n- Participants : les 80 meilleurs des qualifications éligibles\r\n- Invité spécial : V2F, youtubeur spécialisé en cybersécurité\r\n\r\n## Les challenges\r\n\r\nUne cinquantaine de flags répartis dans 9 catégories :\r\n\r\n- Web : exploitation de vulnérabilités Web\r\n- PWN : exploitation de programmes binaires\r\n- Reverse Engineering : rétro-ingénierie\r\n- Crypto : cryptographie\r\n- OSINT : recherche en sources ouvertes\r\n- DFIR : investigation numérique et réponse aux incidents\r\n- Hardware : sécurité matérielle\r\n- Programmi",
-      "updated_at": "2026-12-16T08:38:48.299885+00:00"
+      "updated_at": "2026-12-16T21:08:39.363487+00:00"
     },
     {
       "id": "3429",
@@ -323,10 +323,10 @@
       "format": "Jeopardy",
       "online": true,
       "weight": 0.0,
-      "participants": 58,
+      "participants": 60,
       "location": "",
       "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
-      "updated_at": "2026-12-16T08:38:48.299936+00:00"
+      "updated_at": "2026-12-16T21:08:39.363545+00:00"
     },
     {
       "id": "3511",
@@ -347,6 +347,25 @@
       "updated_at": "2026-12-01T02:19:24.774744+00:00"
     },
     {
+      "id": "3545",
+      "title": "QUESTCON CTF 2027",
+      "url": "https://questcon.ctf7.com/",
+      "ctftime_url": "https://ctftime.org/event/3545/",
+      "start": "2027-01-23T04:30:00+00:00",
+      "finish": "2027-01-24T04:30:00+00:00",
+      "categories": [
+        "osint",
+        "steganography"
+      ],
+      "format": "Jeopardy",
+      "online": true,
+      "weight": 0.0,
+      "participants": 0,
+      "location": "",
+      "description": "ENTER THE QUEST. MASTER THE DIGITAL FRONTIER.\r\n\r\nQUESTCON CTF 2027 is a 24-hour international online Jeopardy-style Capture The Flag competition organized by the OWASP Student Chapter, PCCoE, Pune, India.\r\n\r\nThe competition is open to cybersecurity enthusiasts worldwide, from beginners to experienced players.\r\n\r\nEVENT DETAILS\r\n\r\n- Start: 23 January 2027, 10:00 AM IST (04:30 UTC)\r\n- End: 24 January 2027, 10:00 AM IST (04:30 UTC)\r\n- Duration: 24 hours\r\n- Format: Jeopardy\r\n- Mode: Online\r\n- Team Size: 1–5 members\r\n- Registration Deadline: 22 January 2027\r\n\r\nCHALLENGE CATEGORIES\r\n\r\n- Web Security\r\n- Cryptography\r\n- Digital Forensics\r\n- Reverse Engineering\r\n- Binary Exploitation\r\n- OSINT\r\n- Steganography\r\n- AI Security\r\n- Miscellaneous\r\n\r\nPRIZE POOL\r\n\r\nTotal Cash Prize Pool: ₹15,000 INR\r\n\r\n- First Place: ₹7,000\r\n- Second Place: ₹5,000\r\n- Third Place: ₹3,000\r\n\r\nSPONSORS & PARTNERS\r\n\r\n- State Street\r\n- IITB Trust Lab\r\n\r\nREGISTRATION & COMMUNITY\r\n\r\nOfficial Website: https://questcon.ctf7.com/\r\n\r\nRegistration: https://questcon.ctf7.com/console/\r\n\r\nDiscord: https://discord.gg/9BpjC2TxeK\r\n\r\nWhatsApp Community: https://chat.whatsapp.com/E8QvjRPKpu901NczkOG0nh\r\n\r\nLinkedIn: https://in.linkedin.com/company/owasp-student-chapter-pccoe\r\n\r\nCONTACT\r\n\r\nEmail: owasp@pccoepune.org\r\n\r\nThink Beyond Limits. Hack the Challenge. Capture the Flag.",
+      "updated_at": "2026-12-16T21:08:39.363645+00:00"
+    },
+    {
       "id": "3530",
       "title": "Rawstrix CTF 2027",
       "url": "https://rawstrix.com/ctf/",
@@ -363,7 +382,7 @@
       "participants": 2,
       "location": "",
       "description": "Rawstrix CTF 2027, Republic Day Edition. A free, international, 24-hour online Jeopardy CTF organised by Rawstrix (RAWSTRIX PRIVATE LIMITED), Ahmedabad, India. Solo or teams of up to 4, open to players from every country.\r\n\r\nCategories: web, pwn, crypto, reverse, forensics, OSINT, misc, stego, network, mobile, cloud, IoT, AI and web3, from entry level to hard. All challenges are written in house and hosted on our own platform.\r\n\r\nPartners: Altered Security (Prize Partner) and Code Review Lab (Educational Partner).\r\n\r\nRegistration is free at https://rawstrix.com/ctf/ until 24 January 2027, 23:59 IST.\r\nOnly registered players can sign in.\r\nRules: https://rawstrix.com/ctf/#rules\r\nContact: contact@rawstrix.com | https://t.me/rawstrix",
-      "updated_at": "2026-12-16T08:38:48.300036+00:00"
+      "updated_at": "2026-12-16T21:08:39.363657+00:00"
     }
   ],
   "notified_ids": [
@@ -386,6 +405,7 @@
     "3512",
     "3519",
     "3524",
-    "3530"
+    "3530",
+    "3545"
   ]
 }
