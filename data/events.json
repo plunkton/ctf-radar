@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:20:43.741581+00:00",
+  "updated_at": "2026-12-19T12:20:11.516242+00:00",
   "source": "CTFtime API",
   "events": [
     {
@@ -323,10 +323,10 @@
       "format": "Jeopardy",
       "online": true,
       "weight": 0.0,
-      "participants": 71,
+      "participants": 75,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "updated_at": "2026-12-19T05:20:43.741456+00:00"
+      "updated_at": "2026-12-19T12:20:11.516113+00:00"
     },
     {
       "id": "3511",
@@ -363,7 +363,7 @@
       "participants": 1,
       "location": "",
       "description": "ENTER THE QUEST. MASTER THE DIGITAL FRONTIER.\r\n\r\nQUESTCON CTF 2027 is a 24-hour international online Jeopardy-style Capture The Flag competition organized by the OWASP Student Chapter, PCCoE, Pune, India.\r\n\r\nThe competition is open to cybersecurity enthusiasts worldwide, from beginners to experienced players.\r\n\r\nEVENT DETAILS\r\n\r\n- Start: 23 January 2027, 10:00 AM IST (04:30 UTC)\r\n- End: 24 January 2027, 10:00 AM IST (04:30 UTC)\r\n- Duration: 24 hours\r\n- Format: Jeopardy\r\n- Mode: Online\r\n- Team Size: 1–5 members\r\n- Registration Deadline: 22 January 2027\r\n\r\nCHALLENGE CATEGORIES\r\n\r\n- Web Security\r\n- Cryptography\r\n- Digital Forensics\r\n- Reverse Engineering\r\n- Binary Exploitation\r\n- OSINT\r\n- Steganography\r\n- AI Security\r\n- Miscellaneous\r\n\r\nPRIZE POOL\r\n\r\nTotal Cash Prize Pool: ₹15,000 INR\r\n\r\n- First Place: ₹7,000\r\n- Second Place: ₹5,000\r\n- Third Place: ₹3,000\r\n\r\nSPONSORS & PARTNERS\r\n\r\n- State Street\r\n- IITB Trust Lab\r\n\r\nREGISTRATION & COMMUNITY\r\n\r\nOfficial Website: https://questcon.ctf7.com/\r\n\r\nRegistration: https://questcon.ctf7.com/console/\r\n\r\nDiscord: https://discord.gg/9BpjC2TxeK\r\n\r\nWhatsApp Community: https://chat.whatsapp.com/E8QvjRPKpu901NczkOG0nh\r\n\r\nLinkedIn: https://in.linkedin.com/company/owasp-student-chapter-pccoe\r\n\r\nCONTACT\r\n\r\nEmail: owasp@pccoepune.org\r\n\r\nThink Beyond Limits. Hack the Challenge. Capture the Flag.",
-      "updated_at": "2026-12-19T05:20:43.741554+00:00"
+      "updated_at": "2026-12-19T12:20:11.516215+00:00"
     },
     {
       "id": "3530",
@@ -382,7 +382,7 @@
       "participants": 2,
       "location": "",
       "description": "Rawstrix CTF 2027, Republic Day Edition. A free, international, 24-hour online Jeopardy CTF organised by Rawstrix (RAWSTRIX PRIVATE LIMITED), Ahmedabad, India. Solo or teams of up to 4, open to players from every country.\r\n\r\nCategories: web, pwn, crypto, reverse, forensics, OSINT, misc, stego, network, mobile, cloud, IoT, AI and web3, from entry level to hard. All challenges are written in house and hosted on our own platform.\r\n\r\nPartners: Altered Security (Prize Partner) and Code Review Lab (Educational Partner).\r\n\r\nRegistration is free at https://rawstrix.com/ctf/ until 24 January 2027, 23:59 IST.\r\nOnly registered players can sign in.\r\nRules: https://rawstrix.com/ctf/#rules\r\nContact: contact@rawstrix.com | https://t.me/rawstrix",
-      "updated_at": "2026-12-19T05:20:43.741565+00:00"
+      "updated_at": "2026-12-19T12:20:11.516226+00:00"
     }
   ],
   "notified_ids": [
