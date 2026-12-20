@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:25:15.438159+00:00",
+  "updated_at": "2026-12-20T05:10:19.560207+00:00",
   "source": "CTFtime API",
   "events": [
     {
@@ -323,10 +323,10 @@
       "format": "Jeopardy",
       "online": true,
       "weight": 0.0,
-      "participants": 76,
+      "participants": 77,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "updated_at": "2026-12-19T21:25:13.333818+00:00"
+      "updated_at": "2026-12-20T05:10:19.559984+00:00"
     },
     {
       "id": "3548",
@@ -342,10 +342,10 @@
       "format": "Jeopardy",
       "online": true,
       "weight": 0.0,
-      "participants": 0,
+      "participants": 1,
       "location": "",
       "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.",
-      "updated_at": "2026-12-19T21:25:13.333848+00:00"
+      "updated_at": "2026-12-20T05:10:19.560018+00:00"
     },
     {
       "id": "3547",
@@ -364,7 +364,7 @@
       "participants": 0,
       "location": "",
       "description": "# AutoReply CTF 2026\r\n\r\nAutoReply CTF is a 24 - hour Jeopardy-style cybersecurity competition designed to challenge participants' technical skills, creativity, and problem-solving abilities through a variety of engaging challenges.\r\n\r\n**Challenge Categories:**\r\n\r\n- Web Exploitation\r\n- Digital Forensics (DFIR)\r\n- Reverse Engineering\r\n- Binary Exploitation (Pwn)\r\n- Cryptography\r\n- OSINT\r\n- Steganography\r\n- Miscellaneous\r\n\r\n**Competition Schedule:**\r\n\r\n- **Date:**  December 28, 2026\r\n- **Start Time:** 12:00 PM (GMT+3)\r\n- **End Time:** December 29, 2026 12:00 PM (GMT+3)\r\n- **Duration:** 24 Hours\r\n\r\n**Our Sponsors:**\r\n\r\n- SkillBit Academy\r\n- Knight Squad Academy\r\n- XYZ\r\n\r\nSpecial thanks to our sponsors for supporting AutoReply CTF 2026 and empowering the cybersecurity community.\r\n\r\nGet ready to hack, investigate, decode, and conquer the leaderboard.\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship\r\n\r\n**Happy Hacking & Good Luck!**\r\n\r\nDiscord Server : https://discord.gg/2PG6wQXZS",
-      "updated_at": "2026-12-19T21:25:13.333880+00:00"
+      "updated_at": "2026-12-20T05:10:19.560041+00:00"
     },
     {
       "id": "3511",
@@ -401,7 +401,7 @@
       "participants": 0,
       "location": "",
       "description": "The New Year's CTF 2027, organized by the Beavers0 team from Grodno State University in Belarus, is a competition that has already become a tradition for many.\r\n\r\nThis year, for the first time, the competition will consist of two stages: the Jeopardy CTF (qualifying stage) and an offline incident response competition (final stage).\r\n\r\nThe qualifying stage will include: Cryptography, Web, Reverse, OSINT, Forensics, Steganography and PWN.\r\n\r\nTeams of 1 to 5 people are eligible to participate.\r\n\r\nPlease register at our website\r\nhttp://ctf-spcs.mf.grsu.by\r\n(Registration deadline: 10 Jan 2026)",
-      "updated_at": "2026-12-19T21:25:13.333993+00:00"
+      "updated_at": "2026-12-20T05:10:19.560100+00:00"
     },
     {
       "id": "3545",
@@ -420,7 +420,7 @@
       "participants": 1,
       "location": "",
       "description": "ENTER THE QUEST. MASTER THE DIGITAL FRONTIER.\r\n\r\nQUESTCON CTF 2027 is a 24-hour international online Jeopardy-style Capture The Flag competition organized by the OWASP Student Chapter, PCCoE, Pune, India.\r\n\r\nThe competition is open to cybersecurity enthusiasts worldwide, from beginners to experienced players.\r\n\r\nEVENT DETAILS\r\n\r\n- Start: 23 January 2027, 10:00 AM IST (04:30 UTC)\r\n- End: 24 January 2027, 10:00 AM IST (04:30 UTC)\r\n- Duration: 24 hours\r\n- Format: Jeopardy\r\n- Mode: Online\r\n- Team Size: 1–5 members\r\n- Registration Deadline: 22 January 2027\r\n\r\nCHALLENGE CATEGORIES\r\n\r\n- Web Security\r\n- Cryptography\r\n- Digital Forensics\r\n- Reverse Engineering\r\n- Binary Exploitation\r\n- OSINT\r\n- Steganography\r\n- AI Security\r\n- Miscellaneous\r\n\r\nPRIZE POOL\r\n\r\nTotal Cash Prize Pool: ₹15,000 INR\r\n\r\n- First Place: ₹7,000\r\n- Second Place: ₹5,000\r\n- Third Place: ₹3,000\r\n\r\nSPONSORS & PARTNERS\r\n\r\n- State Street\r\n- IITB Trust Lab\r\n\r\nREGISTRATION & COMMUNITY\r\n\r\nOfficial Website: https://questcon.ctf7.com/\r\n\r\nRegistration: https://questcon.ctf7.com/console/\r\n\r\nDiscord: https://discord.gg/9BpjC2TxeK\r\n\r\nWhatsApp Community: https://chat.whatsapp.com/E8QvjRPKpu901NczkOG0nh\r\n\r\nLinkedIn: https://in.linkedin.com/company/owasp-student-chapter-pccoe\r\n\r\nCONTACT\r\n\r\nEmail: owasp@pccoepune.org\r\n\r\nThink Beyond Limits. Hack the Challenge. Capture the Flag.",
-      "updated_at": "2026-12-19T21:25:13.334085+00:00"
+      "updated_at": "2026-12-20T05:10:19.560165+00:00"
     },
     {
       "id": "3530",
@@ -439,7 +439,7 @@
       "participants": 2,
       "location": "",
       "description": "Rawstrix CTF 2027, Republic Day Edition. A free, international, 24-hour online Jeopardy CTF organised by Rawstrix (RAWSTRIX PRIVATE LIMITED), Ahmedabad, India. Solo or teams of up to 4, open to players from every country.\r\n\r\nCategories: web, pwn, crypto, reverse, forensics, OSINT, misc, stego, network, mobile, cloud, IoT, AI and web3, from entry level to hard. All challenges are written in house and hosted on our own platform.\r\n\r\nPartners: Altered Security (Prize Partner) and Code Review Lab (Educational Partner).\r\n\r\nRegistration is free at https://rawstrix.com/ctf/ until 24 January 2027, 23:59 IST.\r\nOnly registered players can sign in.\r\nRules: https://rawstrix.com/ctf/#rules\r\nContact: contact@rawstrix.com | https://t.me/rawstrix",
-      "updated_at": "2026-12-19T21:25:13.334108+00:00"
+      "updated_at": "2026-12-20T05:10:19.560177+00:00"
     },
     {
       "id": "3538",
@@ -458,7 +458,7 @@
       "participants": 0,
       "location": "",
       "description": "Heads up: the CTF starts at 20:00 Paris time (19:00 UTC).\r\nJoin our Discord: https://discord.gg/Wq6qsWnFfA\r\n\r\nHackDay is a French cybersecurity CTF for students, organised for the 6th year by ESIEESPACE, the student association of ESIEE Paris.\r\n\r\nOnline qualifications: from Friday 29 January 2027, 20:00, to Sunday 31 January 2027, 20:00 (Paris time).\r\nRegistration opens soon on https://hackday.fr/\r\n\r\nThe 25 best teams will be invited to the on-site final at ESIEE Paris (Noisy-le-Grand, France) on 12-13 March 2027.\r\n\r\nCategories: Crypto, Forensics, Hardware, Web, Pwn, Reverse, Steganography, OSINT and more.\r\n\r\nPrizes worth €7,000 for the finalists, including cash prizes and professional certifications.",
-      "updated_at": "2026-12-19T21:25:13.334142+00:00"
+      "updated_at": "2026-12-20T05:10:19.560190+00:00"
     }
   ],
   "notified_ids": [
